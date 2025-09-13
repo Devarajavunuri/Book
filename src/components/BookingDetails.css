@@ -1,0 +1,262 @@
+.booking-details-root {
+  font-family: Arial, sans-serif;
+  background-color: hsl(0, 0%, 96%);
+  min-height: 120vh;
+  width: 100%;
+    /* cap width for big screens */
+  margin: 0 auto;
+  padding: 16px;
+  overflow-x: hidden;
+}
+
+/* Top bar */
+.top-ash {
+  display: flex;
+  align-items: center;
+  background-color: #0a7f7f;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.back-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 12px;
+}
+
+.top-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/* Card styles */
+.card, .card1, .card2 {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-top: 10px;
+}
+
+.section {
+  margin-bottom: 16px;
+}
+
+.section-heading {
+  font-weight: bold;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+/* Order summary */
+.mode-row, .location-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.mode-label {
+  font-weight: 500;
+}
+
+.mode-value {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.location-left {
+  display: flex;
+  align-items: center;
+}
+
+.icon.pin {
+  margin-right: 8px;
+}
+
+.address div {
+  line-height: 1.2;
+}
+
+.edit-address {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Bill summary */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.values {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.price-current {
+  font-weight: bold;
+}
+
+.price-old {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.coupon-link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.dashed-sep {
+  border-top: 1px dashed #ccc;
+  margin: 8px 0;
+}
+
+.grand-total .grand-label {
+  font-weight: bold;
+}
+
+.grand-total .grand-amount {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Pay Now */
+.pay-now-container {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #fff;
+  padding: 12px 16px;
+  z-index: 1000;
+}
+
+.pay-now-btn {
+  width: 94%;
+  background-color: #0a7f7f;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pay-now-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ============================= */
+/* Date & Time Selector Styles */
+/* ============================= */
+.date-container {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;    /* horizontal scroll */
+  padding-bottom: 6px;
+  margin-top: 10px;
+  scrollbar-width: thin; /* for Firefox */
+  scrollbar-color: #0a7f7f #f0f0f0; /* thumb | track */
+}
+
+.date-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.date-container::-webkit-scrollbar-thumb {
+  background: #0a7f7f;
+  border-radius: 4px;
+}
+
+.date-container::-webkit-scrollbar-track {
+  background: #f0f0f0;
+}
+
+.date-box {
+  flex: 0 0 auto; /* don't shrink */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap; /* prevent breaking */
+  transition: all 0.2s ease;
+}
+
+.date-box:hover {
+  border-color: #0a7f7f;
+}
+
+.date-box.selected {
+  background-color: #0a7f7f;
+  color: white;
+  border-color: #0a7f7f;
+}
+/* ============================= */
+/* Desktop adjustments (≥1024px) */
+/* ============================= */
+@media (min-width: 1024px) {
+  .booking-details-root {
+    padding: 32px;
+  }
+
+  .card, .card1, .card2 {
+    padding: 24px;
+    border-radius: 16px;
+  }
+
+  .top-title {
+    font-size: 22px;
+  }
+
+  .section-heading {
+    font-size: 18px;
+  }
+
+  .grand-total .grand-amount {
+    font-size: 20px;
+  }
+}
+/* Time selection */
+.time-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.time-box {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.time-box:hover {
+  border-color: #0a7f7f;
+}
+
+.time-box.selected {
+  background-color: #0a7f7f;
+  color: white;
+  border-color: #0a7f7f;
+}
+
+.time-box.disabled {
+  color: #aaa;
+  border-color: #ddd;
+  cursor: not-allowed;
+  background-color: #f8f8f8;
+}
